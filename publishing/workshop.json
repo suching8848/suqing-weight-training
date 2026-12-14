@@ -1,6 +1,6 @@
 {
   "title": "蘇清的负重训练 | SuQing's Weight Training [SP]",
-  "version": "0.3.3-rc.1",
+  "version": "0.3.3-rc.1+b42.23.0",
   "publishedfileid": "3832881857",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3832881857",
   "github": "https://github.com/suching8848/suqing-weight-training",
@@ -13,5 +13,12 @@
   "visibility": "public",
   "status": "verified_public",
   "verified_at": "2026-11-12T16:20:07.029306+08:00",
-  "content_tree_sha256": "8acbaefc7087b8589dc0cd3646fc16dda06984a08325c1090b61742d1d57a533"
+  "content_tree_sha256": "862662612cb37ee5c802e521584a93188ac3a20f33d33e5d47ddda21d01cf321",
+  "current_update_version": "0.3.3-rc.1+b42.23.0",
+  "current_publication": "publishing/42.23.0-3832881857.json",
+  "current_content_tree_sha256": "862662612cb37ee5c802e521584a93188ac3a20f33d33e5d47ddda21d01cf321",
+  "current_mod_versions": {
+    "SuQingWeightTraining": "0.3.3-rc.1"
+  },
+  "workshop_updated_at_bjt": "2026-12-15 00:19:13"
 }

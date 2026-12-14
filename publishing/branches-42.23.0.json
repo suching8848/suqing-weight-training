@@ -1,0 +1,111 @@
+{
+  "SuQingWeightTraining": {
+    "folder": "SuQingWeightTraining/42.23",
+    "files": {
+      "icon.png": {
+        "sha256": "9258a852c5750d8789c2f11d94e31d46dd282d7d376ae28522359464fb62b59b",
+        "bytes": 22243
+      },
+      "mod.info": {
+        "sha256": "6455adc9f58b44dff6da66a24f8557f4d53022d77685dc6c5a7b95d4c06b4952",
+        "bytes": 1470
+      },
+      "poster.png": {
+        "sha256": "48c6578ec26ad34b0f5111823a1e261e2a74dea731dfe88ed9a9fdaf19606285",
+        "bytes": 811748
+      },
+      "media/registries.lua": {
+        "sha256": "82e652c6ed6c8c849425b7cffa7dc615f7813ba2c743cef1a8af1153f5c8fdfb",
+        "bytes": 1112
+      },
+      "media/sandbox-options.txt": {
+        "sha256": "38cc6a9ca99efe52d4532062711925fe74b3ca70f6f9d6cd459a9bf2e43b4b77",
+        "bytes": 210
+      },
+      "media/scripts/SuQingWeightTraining_Items.txt": {
+        "sha256": "0593242bb64a58987c0dce8dce8aca40964d5b3404c1ad6fb1468b5c78fda215",
+        "bytes": 461
+      },
+      "media/scripts/SuQingWeightTraining_Recipes.txt": {
+        "sha256": "1a366d81e3a82d25d9ae04af0ab1e6ffc5460be3347d409d141857e292022baa",
+        "bytes": 538
+      },
+      "media/textures/Item_SQWT_TrainingBelt.png": {
+        "sha256": "9258a852c5750d8789c2f11d94e31d46dd282d7d376ae28522359464fb62b59b",
+        "bytes": 22243
+      },
+      "media/ui/CategoryIcon/SuQingTrainingBelt.png": {
+        "sha256": "55d192c9f8ab06f708a2dfe12d1c9b273d6e5ea8eb24d48f21bc94dc80fc3b3e",
+        "bytes": 1301
+      },
+      "media/lua/client/SuQingWeightTraining_Bootstrap.lua": {
+        "sha256": "7e6bbfbcd2c74960e9528b2e22341a443984f114dd6c2092791f51957001b8fa",
+        "bytes": 605
+      },
+      "media/lua/shared/SuQingWeightTraining/Core.lua": {
+        "sha256": "a72841f9bf3b79672971bbcb1e23f0eaf1b5fcb34e9a3a72957f15c68fb831a1",
+        "bytes": 4475
+      },
+      "media/lua/shared/SuQingWeightTraining/Items.lua": {
+        "sha256": "cd7f8d0d26ee449daa0e63e22ef670174e6d74196eaf13d2d0631fd52cff9144",
+        "bytes": 4973
+      },
+      "media/lua/shared/Translate/CN/IG_UI.json": {
+        "sha256": "d31a18869fb17266838175f301b1bed2e8c6f6a33e30902e3bcc51bff7dcf95e",
+        "bytes": 251
+      },
+      "media/lua/shared/Translate/CN/ItemName.json": {
+        "sha256": "334985152e748a4757a255dc70e6a41c40fc7da771d868f528bdddd3c2c9a75b",
+        "bytes": 58
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "a4bc19b49eb62cdefa8b5eb797b9795790846d4328769c26ddcd8d94735f3cd9",
+        "bytes": 68
+      },
+      "media/lua/shared/Translate/CN/Sandbox.json": {
+        "sha256": "a92bccf4de347fa273921d0bcc5781675da7d84214671321d2a97f68fea3e205",
+        "bytes": 512
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "ed36bb2d81a545b1a6bc6590da1ca42165a130c9dfe52407795b6966e866acab",
+        "bytes": 93
+      },
+      "media/lua/shared/Translate/CN/UI.json": {
+        "sha256": "f39182aece57d685a0d32858b61d66bcfccf3898ea65aee532c6f00a505f8764",
+        "bytes": 2201
+      },
+      "media/lua/shared/Translate/EN/IG_UI.json": {
+        "sha256": "56c4e215161426c19cf9f827f2d10df32a8e2239127220308bbf34c4b7e83791",
+        "bytes": 257
+      },
+      "media/lua/shared/Translate/EN/ItemName.json": {
+        "sha256": "95b520bfb3db83cdecee0549de9af00157bb3ab551685e101c3cb04731d38fb6",
+        "bytes": 66
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "e7023f0483619324dd0f9e5b764d5b14df2308f48903e81c31e92729876b9876",
+        "bytes": 75
+      },
+      "media/lua/shared/Translate/EN/Sandbox.json": {
+        "sha256": "70edfecb06c6f68b379d7f32d6dcbbae2f060b30c938fd3ba37f9adbdb15cf6e",
+        "bytes": 540
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "ea3352e33c01d535a2dc345ae5699ae7c3527b179d733cd1a83c3515a1e57b96",
+        "bytes": 107
+      },
+      "media/lua/shared/Translate/EN/UI.json": {
+        "sha256": "a2ae891e3df3b8953ab3f5c797b7e99afe58d1a8787d860ddfc1ad8e3a0fdbb4",
+        "bytes": 2177
+      },
+      "media/lua/client/SuQingWeightTraining/Runtime.lua": {
+        "sha256": "55f1e2e8d602119d032c8d2a612312ad2f8399070281c56096645698acf716f4",
+        "bytes": 5012
+      },
+      "media/lua/client/SuQingWeightTraining/StatusUI.lua": {
+        "sha256": "b07d2ee4ed16f668c52c1e74a8eed9fb2c3e11647db6c24f718d23b644282adc",
+        "bytes": 10278
+      }
+    }
+  }
+}

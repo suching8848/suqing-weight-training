@@ -1,5 +1,17 @@
 # SuQing's Weight Training
 
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3832881857 · 0.3.3-rc.1+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3832881857) · [SHA-256](publishing/42.23.0-3832881857.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Includes the training belt sampling update.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 ## 42.22.2 offline compatibility candidate
 
 `0.3.3-rc.1` is a local candidate for B42.21–42.22 single-player. Preserves the training belt item ID, worn slot, and existing training records. In-game testing on 42.22.2 is pending. The release notes below cover the published version.
